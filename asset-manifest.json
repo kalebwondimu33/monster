@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/monster/static/css/main.a1555a2f.css",
+    "main.js": "/monster/static/js/main.30692030.js",
+    "static/js/453.fdc5863c.chunk.js": "/monster/static/js/453.fdc5863c.chunk.js",
+    "index.html": "/monster/index.html",
+    "main.a1555a2f.css.map": "/monster/static/css/main.a1555a2f.css.map",
+    "main.30692030.js.map": "/monster/static/js/main.30692030.js.map",
+    "453.fdc5863c.chunk.js.map": "/monster/static/js/453.fdc5863c.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a1555a2f.css",
+    "static/js/main.30692030.js"
+  ]
+}
